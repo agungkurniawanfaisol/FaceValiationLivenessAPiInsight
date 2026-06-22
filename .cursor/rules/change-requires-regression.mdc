@@ -1,0 +1,15 @@
+---
+description: Verify health and smoke tests before claiming face-attendance work is done
+alwaysApply: true
+---
+
+# Change Requires Regression
+
+Before claiming work complete on face-engine, frontend, or Docker config:
+
+- Run **`curl -s http://localhost:8000/health`** — expect `model_loaded: true` if engine was touched.
+- Run **`./skills.sh project`** if skills or docs changed.
+- Follow **`.cursor/skills/face-attendance-regression-checklist/`** for full checklist.
+- Do not claim done from code reading alone — verify the stack or state what could not be run.
+
+After large sessions, update **`memory.md`** with completed work and follow-ups.

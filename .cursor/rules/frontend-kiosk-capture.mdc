@@ -1,0 +1,16 @@
+---
+description: React kiosk UI — single capture, JPEG compression, Radix admin layout
+globs: frontend/**/*
+alwaysApply: false
+---
+
+# Frontend Admin UI
+
+- **Layout**: Sidebar admin (`AdminLayout`, `Sidebar`) with React Router pages.
+- **UI**: Radix UI primitives + Tailwind (shadcn-style components in `components/ui/`).
+- **Pages**: Dashboard, Verify, Enroll, Employees, Backtest (`src/pages/`).
+- **Single capture** per verify/enroll — not continuous frame streaming.
+- Compress to **JPEG ~75% quality** in `WebcamCapture.jsx` before upload.
+- API calls in **`frontend/src/services/api.js`** — `FormData` multipart for images.
+- **Backtest** page: upload labeled images, run verify, tune `MATCH_THRESHOLD` (`lib/backtest.js`).
+- Tests: `npm run test:run` (Vitest).

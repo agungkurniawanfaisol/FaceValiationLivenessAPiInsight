@@ -1,0 +1,17 @@
+---
+description: Point AI agents to agent.md and project onboarding before making changes
+alwaysApply: true
+---
+
+# Agent Onboarding
+
+Before implementing features, fixing bugs, or refactoring in this repo:
+
+1. Read **`agent.md`** at the repository root (architecture, CPU-only assumptions, API, Docker).
+2. Read **`memory.md`** for in-flight work, build lessons, and follow-ups when resuming or switching AI.
+3. Load **`.cursor/skills/face-attendance-onboarding/`** when structure or pipeline boundaries are unclear.
+4. Run **`./skills.sh project`** to verify project-local skills exist.
+
+**Do not use as source of truth:** guessed `MATCH_THRESHOLD` values — tune empirically (`face-engine/README.md`).
+
+**Layer separation:** HTTP routes intake frames; `FaceEngine` runs detect → encode → match. Do not mix transport into services.

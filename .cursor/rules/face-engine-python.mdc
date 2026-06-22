@@ -1,0 +1,22 @@
+---
+description: Python standards for face-engine — type hints, early returns, pydantic-settings
+globs: face-engine/**/*.py
+alwaysApply: false
+---
+
+# Face Engine Python
+
+- Use **type hints** on all public functions and service methods.
+- Use **early returns**; max nesting depth 3.
+- Config via **`pydantic-settings`** in `app/core/config.py` — add new env vars to `.env.example`.
+- DB access through **`get_db()`** dependency; models in `app/db/models.py`.
+- Embeddings stored as **`embedding_bytes`** (`bytea`); pgvector-ready but not installed yet.
+
+```python
+# ✅ GOOD
+def match(self, query_embedding: np.ndarray, ...) -> MatchResult:
+    if gallery_embeddings.size == 0:
+        return MatchResult(matched=False, ...)
+```
+
+- Future auth: use `app/api/deps.py` dependencies — do not scatter API-key checks across routes.

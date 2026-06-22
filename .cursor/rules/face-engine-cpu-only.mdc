@@ -1,0 +1,24 @@
+---
+description: Face engine must stay CPU-only — no GPU, CUDA, or onnxruntime-gpu
+globs: face-engine/**/*
+alwaysApply: false
+---
+
+# CPU-Only Face Engine
+
+This deployment has **no GPU**. Enforce on every face-engine change:
+
+- Use **`onnxruntime`** (CPU build). Never `onnxruntime-gpu`, CUDA base images, or `CUDAExecutionProvider`.
+- Use **`opencv-python-headless`**, not `opencv-python`.
+- Pin dependency versions in `requirements.txt`; InsightFace via `requirements-insightface.txt` with `--no-deps` in Docker runtime.
+- Model loads **once** at FastAPI startup (`encoder.load()` in lifespan), not per request.
+
+```python
+# ✅ GOOD — CPU provider
+FaceAnalysis(name="buffalo_s", providers=["CPUExecutionProvider"])
+
+# ❌ BAD
+providers=["CUDAExecutionProvider"]
+```
+
+If a library suggests GPU acceleration, document why it is skipped for this project.
