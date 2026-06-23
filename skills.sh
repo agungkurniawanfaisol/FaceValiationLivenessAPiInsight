@@ -63,8 +63,19 @@ install_external() {
   add_skill "mindrally/skills@fastapi-python"
   add_skill "mindrally/skills@computer-vision-opencv"
 
-  # Frontend testing (when Vitest is added)
+  # Frontend (skills.sh registry)
   add_skill "antfu/skills@vitest"
+  add_skill "vercel-labs/agent-skills@vercel-react-best-practices"
+  add_skill "antfu/skills@vite"
+  add_skill "shadcn/ui@shadcn"
+  add_skill "wshobson/agents@tailwind-design-system"
+
+  # Backend / data
+  add_skill "wshobson/agents@python-testing-patterns"
+  add_skill "wshobson/agents@postgresql-table-design"
+
+  # Docker
+  add_skill "github/awesome-copilot@multi-stage-dockerfile"
 }
 
 verify_project_skills() {
@@ -104,6 +115,13 @@ External skills (skills.sh) — installed via npx skills add → .agents/skills/
   mindrally/skills@fastapi-python
   mindrally/skills@computer-vision-opencv
   antfu/skills@vitest
+  vercel-labs/agent-skills@vercel-react-best-practices
+  antfu/skills@vite
+  shadcn/ui@shadcn
+  wshobson/agents@tailwind-design-system
+  wshobson/agents@python-testing-patterns
+  wshobson/agents@postgresql-table-design
+  github/awesome-copilot@multi-stage-dockerfile
 
 Project-local (.cursor/skills/ — read agent.md & skills.md):
   face-attendance-onboarding

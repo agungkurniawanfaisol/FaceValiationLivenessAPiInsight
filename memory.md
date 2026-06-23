@@ -2,7 +2,7 @@
 
 > **Read after `agent.md`** on a new session or when switching assistants. This file records recent work context and follow-ups — not a substitute for official docs.
 
-**Last updated:** 2026-06-22
+**Last updated:** 2026-06-23
 
 ---
 
@@ -65,7 +65,7 @@
 - Project skills in `.cursor/skills/face-attendance-*`
 - Cursor rules in `.cursor/rules/*.mdc` (onboarding, CPU-only, pipeline, regression)
 - New skill: `face-attendance-threshold-tuning`
-- External skills via `skills.sh`: `fastapi-python`, `computer-vision-opencv`, `vitest` (+ existing superpowers/security)
+- External skills via `skills.sh` (15 total): superpowers, security, `fastapi-python`, `computer-vision-opencv`, `vitest`, `vercel-react-best-practices`, `vite`, `shadcn`, `tailwind-design-system`, `python-testing-patterns`, `postgresql-table-design`, `multi-stage-dockerfile`, `database-migration`, `debugging-strategies`
 
 ---
 

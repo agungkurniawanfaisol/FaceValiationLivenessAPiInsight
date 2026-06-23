@@ -56,6 +56,13 @@ Installed into `.agents/skills/` via `npx skills add`:
 | `mindrally/skills@fastapi-python` | FastAPI patterns, async, Pydantic |
 | `mindrally/skills@computer-vision-opencv` | OpenCV / image processing patterns |
 | `antfu/skills@vitest` | Frontend unit tests (Vitest) |
+| `vercel-labs/agent-skills@vercel-react-best-practices` | React 18 patterns, performance |
+| `antfu/skills@vite` | Vite config, build, dev server |
+| `shadcn/ui@shadcn` | shadcn/Radix UI components |
+| `wshobson/agents@tailwind-design-system` | Tailwind 3 layout, tokens, design system |
+| `wshobson/agents@python-testing-patterns` | pytest for face-engine |
+| `wshobson/agents@postgresql-table-design` | Postgres schema design (`bytea`, indexes) |
+| `github/awesome-copilot@multi-stage-dockerfile` | Multi-stage Docker builds |
 
 ---
 
@@ -93,6 +100,13 @@ Shared across projects on this machine:
 | Enroll employees | `face-attendance-enrollment` |
 | Threshold tuning | `face-attendance-threshold-tuning` |
 | Before done | `face-attendance-regression-checklist` |
+| React UI / pages | external `vercel-react-best-practices` |
+| Vite config / build | external `vite` |
+| shadcn / Radix components | external `shadcn` |
+| Tailwind layout / tokens | external `tailwind-design-system` |
+| face-engine pytest | external `python-testing-patterns` |
+| Postgres schema design | external `postgresql-table-design` |
+| Dockerfile changes | external `multi-stage-dockerfile` |
 | Postgres schema change | external `database-migration` |
 | Hard bug | external `systematic-debugging` |
 | Future auth hardening | external `owasp-security` |
